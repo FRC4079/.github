@@ -32,6 +32,13 @@ Don't forget to update the alt tag with the actual repository name (for example,
 
 <br/>
 
+<h2 align="center">2027 Season</h2>
+<div align="center">
+  
+</div>
+
+<h1 align="center">Previous Repos</h1>
+
 <h2 align="center">2026 Season</h2>
 <div align="center">
   <a href="https://github.com/FRC4079/Rebuilt-2026" target="_blank">
@@ -41,8 +48,6 @@ Don't forget to update the alt tag with the actual repository name (for example,
     <img src="https://readme-lang-a4i1owqgi-envidtechs-projects.vercel.app/api/pin/?username=FRC4079&repo=Rebuilt-2026-Offseason&theme=github_dark" width="40%" alt="Rebuilt 2026 Offseason"/>
   </a>
 </div>
-
-<h1 align="center">Previous Repos</h1>
 
 <h2 align="center">2025 Season</h2>
 <div align="center">
